@@ -1,0 +1,47 @@
+{
+  "point_accuracy": 0.910889387829912,
+  "instance_miou": 0.8256618407185959,
+  "per_part_iou": [
+    0.8642476341566898,
+    0.8454698096338777,
+    0.7494293659732674,
+    0.7597010579442881
+  ],
+  "num_shapes": 341,
+  "num_points": 698368,
+  "checkpoint": "C:\\Users\\ASUS\\Desktop\\大三上\\计算机视觉与模式识别\\lab1-part2\\airplane_full_v1\\checkpoints\\best.pt",
+  "split": "test",
+  "points_per_shape": 2048,
+  "limit": 0,
+  "train_points_per_shape": 512,
+  "model_config": {
+    "feature_transform": false
+  },
+  "exports": [
+    {
+      "stem": "test_0000",
+      "test_index": 0,
+      "model_id": "02691156/points/c9be9f07f5ae7c375d7629390efe0a2.pts"
+    },
+    {
+      "stem": "test_0001",
+      "test_index": 1,
+      "model_id": "02691156/points/d72a483cf8a0cf2bbbf3143b1cb6076a.pts"
+    },
+    {
+      "stem": "test_0002",
+      "test_index": 2,
+      "model_id": "02691156/points/43d8125d940bb2ae850f318836ee7512.pts"
+    },
+    {
+      "stem": "test_0003",
+      "test_index": 3,
+      "model_id": "02691156/points/8ff8f3c845e7ae8443afdb9c81ff2967.pts"
+    },
+    {
+      "stem": "test_0004",
+      "test_index": 4,
+      "model_id": "02691156/points/e3aff5ae3e8f2a7c4c2c88971423d0be.pts"
+    }
+  ]
+}

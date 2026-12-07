@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "All Python files parse and compile without execution",
+    "Upstream model.py byte identity verified",
+    "k=4; HDF5 labels 0..3; NLL loss consumes upstream log_softmax",
+    "train/val/test separated; model and train/validation/test inputs use selected device",
+    "New checkpoint format fxia22_airplane_v1; old teaching checkpoints rejected"
+  ],
+  "not_performed": "No torch installation/import, training, GPU tests or inference"
+}

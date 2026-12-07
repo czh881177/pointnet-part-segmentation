@@ -1,0 +1,27 @@
+{
+  "repo": "https://github.com/fxia22/pointnet.pytorch",
+  "commit": "bafbf401e0af19be3262e448c59313fd2be0e421",
+  "files": [
+    {
+      "upstream_path": "pointnet/model.py",
+      "saved_path": "pointnet/model.py",
+      "sha256": "ee528653427328933f5f29b8050c33b2df8ed0f46c9bd24ca5c8f1c71d83fd5c"
+    },
+    {
+      "upstream_path": "LICENSE",
+      "saved_path": "LICENSE",
+      "sha256": "31b59e2919bc0d6dd91a258f94552067e8d374ccbd655556160ccb4cbd7fd506"
+    },
+    {
+      "upstream_path": "utils/train_segmentation.py",
+      "saved_path": "upstream_reference/train_segmentation.py",
+      "sha256": "38d112727e0925c41acb64f2dc2bc5729b21958704cf3dd8ffade5aa82193436"
+    },
+    {
+      "upstream_path": "pointnet/dataset.py",
+      "saved_path": "upstream_reference/dataset.py",
+      "sha256": "d9e51eb0afc7b7e9b71c80dc9688d5b6c6fa0f855a6ebf5896777a8e7d976f7d"
+    }
+  ],
+  "model_policy": "pointnet/model.py is copied byte-for-byte; no architecture edits"
+}

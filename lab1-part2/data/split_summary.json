@@ -1,0 +1,22 @@
+{
+  "total": 2690,
+  "counts": {
+    "train": 1958,
+    "val": 391,
+    "test": 341
+  },
+  "ratios": {
+    "train": 0.7278810408921933,
+    "val": 0.14535315985130112,
+    "test": 0.12676579925650558
+  },
+  "split_policy": "Preserve downloaded source splits; do not reshuffle test into training.",
+  "points_per_shape": 2048,
+  "part_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "verification": "read-back equality, finite coordinates, class/range checks, disjoint model IDs and exact XYZ hashes"
+}

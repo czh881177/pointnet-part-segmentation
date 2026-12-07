@@ -1,0 +1,543 @@
+[
+  {
+    "sample": "airplane_01",
+    "category": "airplane",
+    "category_id": 0,
+    "source_h5": "train0.h5",
+    "source_index": 1722,
+    "source_model": "02691156/points/3cbc83ba49edeccebc0909d98a1ff2b4.pts",
+    "point_count": 2048,
+    "part_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ply": "airplane/airplane_01.ply",
+    "npz": "airplane/airplane_01.npz",
+    "sha256": "888aed9150565b721f726ca7ba067492113c403adceeb939a2f22bf8897b547e"
+  },
+  {
+    "sample": "airplane_02",
+    "category": "airplane",
+    "category_id": 0,
+    "source_h5": "train0.h5",
+    "source_index": 1723,
+    "source_model": "02691156/points/b63f7eb03f91f8a7de04805f7d685d.pts",
+    "point_count": 2048,
+    "part_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ply": "airplane/airplane_02.ply",
+    "npz": "airplane/airplane_02.npz",
+    "sha256": "d3c3c055f1d1ecfcaf556dc1ceead2c3d805b83e335cf71c2fee0d8ff3aa23b0"
+  },
+  {
+    "sample": "bag_01",
+    "category": "bag",
+    "category_id": 1,
+    "source_h5": "train0.h5",
+    "source_index": 1521,
+    "source_model": "02773838/points/65680f336a50db976afa58a86636d6be.pts",
+    "point_count": 2048,
+    "part_ids": [
+      4,
+      5
+    ],
+    "ply": "bag/bag_01.ply",
+    "npz": "bag/bag_01.npz",
+    "sha256": "86e8e2d5ce9d4c80d0b4429e3a5349fed7d0579652039d2be0b84f0cee486048"
+  },
+  {
+    "sample": "bag_02",
+    "category": "bag",
+    "category_id": 1,
+    "source_h5": "train0.h5",
+    "source_index": 1452,
+    "source_model": "02773838/points/68b7ca73de30ad6df2197da8dec8488d.pts",
+    "point_count": 2048,
+    "part_ids": [
+      4,
+      5
+    ],
+    "ply": "bag/bag_02.ply",
+    "npz": "bag/bag_02.npz",
+    "sha256": "032cc06d43afc218e6fc28c936406afb3eea3be9c1778f1e94cd1fa66d9a679f"
+  },
+  {
+    "sample": "cap_01",
+    "category": "cap",
+    "category_id": 2,
+    "source_h5": "train0.h5",
+    "source_index": 30,
+    "source_model": "02954340/points/e7e61ccc69e18440a52821bf1aa3b19a.pts",
+    "point_count": 2048,
+    "part_ids": [
+      6,
+      7
+    ],
+    "ply": "cap/cap_01.ply",
+    "npz": "cap/cap_01.npz",
+    "sha256": "eb0dc1134b49d3002b9861a1020b9d6f1e62d06162b32cba721aa4d089705e01"
+  },
+  {
+    "sample": "cap_02",
+    "category": "cap",
+    "category_id": 2,
+    "source_h5": "train0.h5",
+    "source_index": 455,
+    "source_model": "02954340/points/d18c3ce1f186c16976bb31db0358e9c6.pts",
+    "point_count": 2048,
+    "part_ids": [
+      6,
+      7
+    ],
+    "ply": "cap/cap_02.ply",
+    "npz": "cap/cap_02.npz",
+    "sha256": "2f2f3ef234c3bd8c7834acba8d87528c93a8f39f0535791212914ca1190edbe2"
+  },
+  {
+    "sample": "car_01",
+    "category": "car",
+    "category_id": 3,
+    "source_h5": "train0.h5",
+    "source_index": 1101,
+    "source_model": "02958343/points/45673b0840de7daefe5083d20d7b5c42.pts",
+    "point_count": 2048,
+    "part_ids": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "ply": "car/car_01.ply",
+    "npz": "car/car_01.npz",
+    "sha256": "a6c74539f9ada2023108789714674f0d592061851cca7757977dae9799611652"
+  },
+  {
+    "sample": "car_02",
+    "category": "car",
+    "category_id": 3,
+    "source_h5": "train0.h5",
+    "source_index": 929,
+    "source_model": "02958343/points/d776d298be6bfe88e78002a96f52ef26.pts",
+    "point_count": 2048,
+    "part_ids": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "ply": "car/car_02.ply",
+    "npz": "car/car_02.npz",
+    "sha256": "489f075cc452287761da2bc9237c5cc94e44786e942d1b812294aa064b50e947"
+  },
+  {
+    "sample": "chair_01",
+    "category": "chair",
+    "category_id": 4,
+    "source_h5": "train0.h5",
+    "source_index": 825,
+    "source_model": "03001627/points/4dde5285971f0b73ba4ec8b7deb104ae.pts",
+    "point_count": 2048,
+    "part_ids": [
+      12,
+      13,
+      14
+    ],
+    "ply": "chair/chair_01.ply",
+    "npz": "chair/chair_01.npz",
+    "sha256": "9658008c25a946bdba76f37e53ceb619069a535cd2c1cfece10b0d5a3035ee60"
+  },
+  {
+    "sample": "chair_02",
+    "category": "chair",
+    "category_id": 4,
+    "source_h5": "train0.h5",
+    "source_index": 580,
+    "source_model": "03001627/points/20b0a82068ae767c34cc22336880d45c.pts",
+    "point_count": 2048,
+    "part_ids": [
+      12,
+      13,
+      14
+    ],
+    "ply": "chair/chair_02.ply",
+    "npz": "chair/chair_02.npz",
+    "sha256": "9d51765576419e7bce956a463b0675cf7b3a7cbf48c6d04997f0d33626badaab"
+  },
+  {
+    "sample": "earphone_01",
+    "category": "earphone",
+    "category_id": 5,
+    "source_h5": "train0.h5",
+    "source_index": 1286,
+    "source_model": "03261776/points/763f06de96ae50d5823e88e264b80650.pts",
+    "point_count": 2048,
+    "part_ids": [
+      16,
+      17,
+      18
+    ],
+    "ply": "earphone/earphone_01.ply",
+    "npz": "earphone/earphone_01.npz",
+    "sha256": "e1afea74668f06a098d937d0562bbc4366c4cd4aac41b81a828024d538cb809a"
+  },
+  {
+    "sample": "earphone_02",
+    "category": "earphone",
+    "category_id": 5,
+    "source_h5": "train0.h5",
+    "source_index": 343,
+    "source_model": "03261776/points/724c6fc81a27625bb158ade66cebf744.pts",
+    "point_count": 2048,
+    "part_ids": [
+      16,
+      17,
+      18
+    ],
+    "ply": "earphone/earphone_02.ply",
+    "npz": "earphone/earphone_02.npz",
+    "sha256": "920b0ec46024dfc505f3ab206e7780ba9c5d1593d61ed2b19fa9c4c14a7d06cb"
+  },
+  {
+    "sample": "guitar_01",
+    "category": "guitar",
+    "category_id": 6,
+    "source_h5": "train0.h5",
+    "source_index": 701,
+    "source_model": "03467517/points/5ac1d8b6d9ebb18d48385c672f40e577.pts",
+    "point_count": 2048,
+    "part_ids": [
+      19,
+      20,
+      21
+    ],
+    "ply": "guitar/guitar_01.ply",
+    "npz": "guitar/guitar_01.npz",
+    "sha256": "a096cb0c92ed46aac4685da1969e1735219ad4e9edd53b30d4feeaad3b0e4769"
+  },
+  {
+    "sample": "guitar_02",
+    "category": "guitar",
+    "category_id": 6,
+    "source_h5": "train0.h5",
+    "source_index": 1186,
+    "source_model": "03467517/points/1218fa3b8681bfa5d57700c05b1862d8.pts",
+    "point_count": 2048,
+    "part_ids": [
+      19,
+      20,
+      21
+    ],
+    "ply": "guitar/guitar_02.ply",
+    "npz": "guitar/guitar_02.npz",
+    "sha256": "039be6f1276f9864a4f58c153a2dff9894d58c12bb6ecdf5e82368e89bc0f6c4"
+  },
+  {
+    "sample": "knife_01",
+    "category": "knife",
+    "category_id": 7,
+    "source_h5": "train0.h5",
+    "source_index": 179,
+    "source_model": "03624134/points/95d6e8797064d09ea4dd752ddde80fb1.pts",
+    "point_count": 2048,
+    "part_ids": [
+      22,
+      23
+    ],
+    "ply": "knife/knife_01.ply",
+    "npz": "knife/knife_01.npz",
+    "sha256": "b38e297b67706c655aafc8c7f3cfeaccd3773cba46975a11989c284d0301833e"
+  },
+  {
+    "sample": "knife_02",
+    "category": "knife",
+    "category_id": 7,
+    "source_h5": "train0.h5",
+    "source_index": 672,
+    "source_model": "03624134/points/118141f7d22bc46eaeb7b7328341827a.pts",
+    "point_count": 2048,
+    "part_ids": [
+      22,
+      23
+    ],
+    "ply": "knife/knife_02.ply",
+    "npz": "knife/knife_02.npz",
+    "sha256": "5bb7779552504d1043f785358f020ad664e66890165366b422b12529ef5e8406"
+  },
+  {
+    "sample": "lamp_01",
+    "category": "lamp",
+    "category_id": 8,
+    "source_h5": "train0.h5",
+    "source_index": 851,
+    "source_model": "03636649/points/16efeb266e249dd63a52a79d6f5aab84.pts",
+    "point_count": 2048,
+    "part_ids": [
+      24,
+      25,
+      27
+    ],
+    "ply": "lamp/lamp_01.ply",
+    "npz": "lamp/lamp_01.npz",
+    "sha256": "44c18740b83355ff604316b4002b5897cc30bae2494eebe771b3ff35c325348f"
+  },
+  {
+    "sample": "lamp_02",
+    "category": "lamp",
+    "category_id": 8,
+    "source_h5": "train0.h5",
+    "source_index": 291,
+    "source_model": "03636649/points/c1d2b20435cbeea0c0028f3b08785d05.pts",
+    "point_count": 2048,
+    "part_ids": [
+      24,
+      25,
+      27
+    ],
+    "ply": "lamp/lamp_02.ply",
+    "npz": "lamp/lamp_02.npz",
+    "sha256": "ec3299085633a4818816fe454cf34089d860216680aece9b4b1c79cff3cd1b5b"
+  },
+  {
+    "sample": "laptop_01",
+    "category": "laptop",
+    "category_id": 9,
+    "source_h5": "train0.h5",
+    "source_index": 216,
+    "source_model": "03642806/points/e5d666a9b3aceaa2626c1b61fb70e077.pts",
+    "point_count": 2048,
+    "part_ids": [
+      28,
+      29
+    ],
+    "ply": "laptop/laptop_01.ply",
+    "npz": "laptop/laptop_01.npz",
+    "sha256": "57e9e214a1f03f48368a998572c69cfd8e7225187e7339a25e9677c6905f2103"
+  },
+  {
+    "sample": "laptop_02",
+    "category": "laptop",
+    "category_id": 9,
+    "source_h5": "train0.h5",
+    "source_index": 785,
+    "source_model": "03642806/points/8e38d4d1f849f024296462783ef76d22.pts",
+    "point_count": 2048,
+    "part_ids": [
+      28,
+      29
+    ],
+    "ply": "laptop/laptop_02.ply",
+    "npz": "laptop/laptop_02.npz",
+    "sha256": "b6c9bd0a40587d3d06fe1666f8dc9c1d52cf330e622c076b980e1c2b9e76de8e"
+  },
+  {
+    "sample": "motorbike_01",
+    "category": "motorbike",
+    "category_id": 10,
+    "source_h5": "train0.h5",
+    "source_index": 538,
+    "source_model": "03790512/points/2d655fc4ecb2df2a747c19778aa6cc0.pts",
+    "point_count": 2048,
+    "part_ids": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "ply": "motorbike/motorbike_01.ply",
+    "npz": "motorbike/motorbike_01.npz",
+    "sha256": "eb747dededb362ff0f3fefef8c04200e74f2eee3a649abc5470141fd5cb4e160"
+  },
+  {
+    "sample": "motorbike_02",
+    "category": "motorbike",
+    "category_id": 10,
+    "source_h5": "train0.h5",
+    "source_index": 1083,
+    "source_model": "03790512/points/e036a72a92033782b9ba8289eb4d47d.pts",
+    "point_count": 2048,
+    "part_ids": [
+      30,
+      31,
+      32,
+      33,
+      35
+    ],
+    "ply": "motorbike/motorbike_02.ply",
+    "npz": "motorbike/motorbike_02.npz",
+    "sha256": "fa941945085b08891e2cdd3b6a11c86eff22a3562cff48cd393e41538196b3b9"
+  },
+  {
+    "sample": "mug_01",
+    "category": "mug",
+    "category_id": 11,
+    "source_h5": "train0.h5",
+    "source_index": 1863,
+    "source_model": "03797390/points/71995893d717598c9de7b195ccfa970.pts",
+    "point_count": 2048,
+    "part_ids": [
+      36,
+      37
+    ],
+    "ply": "mug/mug_01.ply",
+    "npz": "mug/mug_01.npz",
+    "sha256": "06249c2b78a7c3cf3b5ebd481d91278df8773be69420e6ee502eeccaa15b5a01"
+  },
+  {
+    "sample": "mug_02",
+    "category": "mug",
+    "category_id": 11,
+    "source_h5": "train0.h5",
+    "source_index": 266,
+    "source_model": "03797390/points/5582a89be131867846ebf4f1147c3f0f.pts",
+    "point_count": 2048,
+    "part_ids": [
+      36,
+      37
+    ],
+    "ply": "mug/mug_02.ply",
+    "npz": "mug/mug_02.npz",
+    "sha256": "e4f5c0b6268519aa92caefdd4c9b29c5cef0db26af762c13353ee4ffd193f28d"
+  },
+  {
+    "sample": "pistol_01",
+    "category": "pistol",
+    "category_id": 12,
+    "source_h5": "train0.h5",
+    "source_index": 54,
+    "source_model": "03948459/points/2eca5fa283b317c7602717bb378973f1.pts",
+    "point_count": 2048,
+    "part_ids": [
+      38,
+      39,
+      40
+    ],
+    "ply": "pistol/pistol_01.ply",
+    "npz": "pistol/pistol_01.npz",
+    "sha256": "2a2bca9d1469ca6e6036f7182eb8a32d430ca69a43c5311f75ed55e38aa9d44c"
+  },
+  {
+    "sample": "pistol_02",
+    "category": "pistol",
+    "category_id": 12,
+    "source_h5": "train0.h5",
+    "source_index": 1913,
+    "source_model": "03948459/points/732dedcf453bcf0615ea1d7806d654ad.pts",
+    "point_count": 2048,
+    "part_ids": [
+      38,
+      39,
+      40
+    ],
+    "ply": "pistol/pistol_02.ply",
+    "npz": "pistol/pistol_02.npz",
+    "sha256": "60c92be902d6e8788c18e76c576746db646a3cdcb71ef29d01d847c4130ee2d7"
+  },
+  {
+    "sample": "rocket_01",
+    "category": "rocket",
+    "category_id": 13,
+    "source_h5": "train0.h5",
+    "source_index": 99,
+    "source_model": "04099429/points/b6a04a1ad7e71394973c59607554704c.pts",
+    "point_count": 2048,
+    "part_ids": [
+      41,
+      42,
+      43
+    ],
+    "ply": "rocket/rocket_01.ply",
+    "npz": "rocket/rocket_01.npz",
+    "sha256": "602e00ed21b9d8f2d2bc421eba84d03e12e998c1f93d878a0ce4dd8c88ece3b4"
+  },
+  {
+    "sample": "rocket_02",
+    "category": "rocket",
+    "category_id": 13,
+    "source_h5": "train0.h5",
+    "source_index": 1016,
+    "source_model": "04099429/points/1ada292665f218a8789f2aa296a418cc.pts",
+    "point_count": 2048,
+    "part_ids": [
+      41,
+      42,
+      43
+    ],
+    "ply": "rocket/rocket_02.ply",
+    "npz": "rocket/rocket_02.npz",
+    "sha256": "d6cafa6ec8b8deb7d9b60b21c784b1b85b81f52bc26d620339d14a59405cabbc"
+  },
+  {
+    "sample": "skateboard_01",
+    "category": "skateboard",
+    "category_id": 14,
+    "source_h5": "train0.h5",
+    "source_index": 813,
+    "source_model": "04225987/points/4473c1e89500747b5cc36f190f62c41.pts",
+    "point_count": 2048,
+    "part_ids": [
+      44,
+      45,
+      46
+    ],
+    "ply": "skateboard/skateboard_01.ply",
+    "npz": "skateboard/skateboard_01.npz",
+    "sha256": "e59f6eb45cd630efd05f5d08daf404be1834106542b85ffa73a35090d223f159"
+  },
+  {
+    "sample": "skateboard_02",
+    "category": "skateboard",
+    "category_id": 14,
+    "source_h5": "train0.h5",
+    "source_index": 731,
+    "source_model": "04225987/points/e314be67e02df59c520f00c860557591.pts",
+    "point_count": 2048,
+    "part_ids": [
+      44,
+      45
+    ],
+    "ply": "skateboard/skateboard_02.ply",
+    "npz": "skateboard/skateboard_02.npz",
+    "sha256": "4ad31561d5c2c2c4c3e539c2fd7de3a5bb2f1181f9b2c2cc867eefc9aeb0309a"
+  },
+  {
+    "sample": "table_01",
+    "category": "table",
+    "category_id": 15,
+    "source_h5": "train0.h5",
+    "source_index": 592,
+    "source_model": "04379243/points/8a545c071537d55014038d588fd1342f.pts",
+    "point_count": 2048,
+    "part_ids": [
+      47,
+      48,
+      49
+    ],
+    "ply": "table/table_01.ply",
+    "npz": "table/table_01.npz",
+    "sha256": "8cdef29c8f9fa8b0a1b50d5ab4a6a45563cccf844a144d76f1f2e6b24d2dcdeb"
+  },
+  {
+    "sample": "table_02",
+    "category": "table",
+    "category_id": 15,
+    "source_h5": "train0.h5",
+    "source_index": 511,
+    "source_model": "04379243/points/2fe5bbb0df6925d1f12d7184a2ad3430.pts",
+    "point_count": 2048,
+    "part_ids": [
+      47,
+      48
+    ],
+    "ply": "table/table_02.ply",
+    "npz": "table/table_02.npz",
+    "sha256": "b5a707306ade57e48a4d62336a469729a5ec7759b18f7ddcdfee8841ca7cb567"
+  }
+]
